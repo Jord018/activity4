@@ -15,7 +15,7 @@ class _ThirdPageState extends State<ThirdPage> {
     return Scaffold(
       appBar: AppBar(title: const Text('Third Page')),
       body: Center(
-        child: Column(children: [Text('This is the third page.'),btnmainpage(context),btnsecondpage(context)])
+        child: Column(children: [Text('This is the third page.'),btnmainpage(context),btnsecondpage(context),btnBack(context)])
     ));
   }
   Widget btnmainpage(BuildContext context) => TextButton(

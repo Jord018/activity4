@@ -41,7 +41,7 @@ class _MyHomePageState extends State<MyHomePage> {
         title: Text(widget.title),
       ),
       body: Center(
-        child: Column(children: [Text('This is the home page.'),btnsecondpage(context),btnthirdpage(context)])
+        child: Column(children: [Text('This is the home page.'),btnsecondpage(context),btnthirdpage(context),btnBack(context)])
       )
     );
   }

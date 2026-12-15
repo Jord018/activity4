@@ -17,7 +17,7 @@ class _SecondPageState extends State<SecondPage> {
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
       body: Center(
-        child: Column(children: [Text('This is the second page.'),btnmainpage(context),btnthirdpage(context)])
+        child: Column(children: [Text('This is the second page.'),btnmainpage(context),btnthirdpage(context),btnBack(context)])
     ));
   }
 
